@@ -1,0 +1,15 @@
+# Database & Config
+includes/config.php
+data/database.sql
+
+# XAMPP & OS
+.DS_Store
+Thumbs.db
+error_log
+
+# Uploads (Opsional, jika ingin folder kosong)
+assets/images/kegiatan/*
+assets/images/galeri/*
+assets/images/pembina/*
+assets/images/pengurus/*
+!assets/images/.gitkeep
